@@ -3635,7 +3635,7 @@
     "english": "What do you want? Have you"
   },
   {
-    "time": "01:01:18",
+    *"time": "01:01:18",
     "text": "Dilini mi yuttun be adam, konuşsana!",
     "english": "lost your tongue, man? Speak up! A"
   },
@@ -4116,7 +4116,7 @@
   },
   {
     "time": "01:07:48",
-    "text": "Yavrum, sarayda ziyafet var.",
+    *"text": "Yavrum, sarayda ziyafet var.",
     "english": "My dear, there's a feast at the palace. Decide whether"
   },
   {
