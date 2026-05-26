@@ -64,4 +64,4 @@ tqdm==4.67.1
 transformers==4.57.1
 typing_extensions==4.15.0
 urllib3==2.5.0
-yt-dlp==2025.10.14
+yt-dlp==2026.2.21
